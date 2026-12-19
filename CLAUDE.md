@@ -32,3 +32,7 @@ Aquí están instaladas las skills `/ig-*` (en `.claude/skills/`).
 7. **Entregables en Google Drive.** Jorge no abre archivos del repositorio. Todo libreto o
    análisis terminado se entrega como Google Doc en su Drive (cliente Marcelo Pino: carpeta
    con id 1FOKC_UOS9VSbrfO_NgZO3oVPbZPoPRus) y se le pasa el link. El repo queda como respaldo.
+8. **Future pacing variado.** No abrir siempre con "Imagina…". Rotar fórmulas: dos futuros
+   ("tienes dos opciones…"), afirmación ("este sábado vas a…"), "la próxima vez que…",
+   reloj ("en tres horas podrías estar…"), POV / "te cuento lo que pasa…", y la consecuencia
+   ("…y te vas a preguntar por qué no viniste antes").
