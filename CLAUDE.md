@@ -36,3 +36,5 @@ Aquí están instaladas las skills `/ig-*` (en `.claude/skills/`).
    ("tienes dos opciones…"), afirmación ("este sábado vas a…"), "la próxima vez que…",
    reloj ("en tres horas podrías estar…"), POV / "te cuento lo que pasa…", y la consecuencia
    ("…y te vas a preguntar por qué no viniste antes").
+9. **La Parrilla de Pino no está frente al mar.** Está en el campo, retirada: el mar se ve a lo
+   lejos. Decir "entre el campo y el mar" o "con el mar a lo lejos", nunca "frente al mar".
