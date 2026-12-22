@@ -37,8 +37,10 @@ Frase para los videos: "Te llevas más de doscientos mil pesos en valor por 47 d
 - Los bonos tienen que existir antes de anunciarlos. Hoy hay que producir los PDF 2, 3 y 4.
 
 ## 1.4 Garantía
-Propuesta: "Mira las nueve clases. Si en tu próximo asado no eliges el vino con más seguridad, te devuelvo toda la plata."
-Hotmart: {{días de garantía}}. Hay que confirmarla con Marcelo antes de decirla en cámara.
+Hotmart: 7 días de garantía, con devolución del 100 %.
+Frase para los videos: "Tienes siete días para verlo. Si no te convence, te devuelvo toda la plata. El riesgo lo corro yo."
+Ojo: la garantía es de 7 días. No hay que prometer cosas que pasan después de ese plazo, como "si en tu próximo asado no eliges mejor".
+Las 9 clases duran menos de 90 minutos en total, así que se alcanzan a ver enteras dentro de los 7 días. Es un buen argumento.
 
 ---
 
@@ -46,7 +48,6 @@ Hotmart: {{días de garantía}}. Hay que confirmarla con Marcelo antes de decirl
 
 | Pendiente | Por qué importa | Quién |
 | --- | --- | --- |
-| Días de garantía en Hotmart | Va en todos los videos | Agencia |
 | Precio del upgrade "Actualizaciones de por vida" | Para probar subirlo | Agencia |
 | Los 30 vinos de la lista | Hay que armar el PDF | Marcelo |
 | Contenido de la guía del restaurante y del maridaje | Hay que armar los PDF | Marcelo, con redacción de Vascospro |
@@ -155,8 +156,8 @@ Y al terminar, tu diploma de Vino desde Cero.
 Cuarenta mil más.
 En total, más de doscientos mil pesos en valor.
 Hoy te llevas todo por cuarenta y siete dólares.
-Y si en tu próximo asado no eliges con más seguridad,
-te devuelvo la plata. El riesgo lo corro yo.
+Y tienes siete días para verlo.
+Si no te convence, te devuelvo toda la plata. El riesgo lo corro yo.
 Soy Marcelo Pino, dos veces Mejor Sommelier de Chile.
 Los bonos son solo hasta {{fecha}}.
 Toca el botón.
@@ -167,7 +168,7 @@ Hook en pantalla: TE QUEDASTE A UN CLIC
 Te quedaste a un clic.
 Y te entiendo: ver el precio en dólares asusta.
 Son unos cincuenta y un mil pesos. Menos que una cena para dos.
-Y tienen garantía: si no te sirve, te devuelvo la plata.
+Y tienes siete días de garantía: si no te sirve, te devuelvo la plata.
 En tres horas podrías estar viendo la primera clase.
 Y este fin de semana, eligiendo el vino del asado.
 Soy Marcelo Pino. Te espero en Vino desde Cero.
