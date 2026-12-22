@@ -12,25 +12,23 @@ Regla: no se inventan cifras. Lo que falta va como {{dato}}.
 
 | N.º | Pieza | Qué es | Valor |
 | --- | --- | --- | --- |
-| 1 | Vino desde Cero | 9 clases de menos de 10 minutos, acceso de por vida | {{valor del curso}} |
+| 1 | Vino desde Cero | 9 clases de menos de 10 minutos, acceso de por vida | US$47 (unos $51.000) |
 | 2 | Lista de vinos recomendados por Marcelo (PDF) | 30 vinos: 20 tintos, 5 blancos y 5 espumantes | $40.000 |
 | 3 | Guía para pedir vino en un restaurante (PDF) | Cómo leer la carta y pedir sin dudar | $25.000 |
 | 4 | Cómo maridar un asado (PDF) | Qué vino va con cada corte | $60.000 |
-| 5 | Sesión de preguntas en vivo con Marcelo | Online, {{frecuencia y duración}} | $25.000 |
-| 6 | Certificado de Vino desde Cero | Solo si existe: {{confirmar}} | $25.000 |
+| 5 | Diploma de Vino desde Cero | Certificado al terminar las 9 clases | $40.000 |
 
 ## 1.2 La cuenta
 
 | Concepto | Monto |
 | --- | --- |
-| Bonos 2 a 5 (lista, guía, maridaje y sesión en vivo) | $150.000 |
-| Con el certificado (bono 6) | $175.000 |
-| Valor del curso | {{valor del curso}} |
-| Valor total | $175.000 + {{valor del curso}} |
+| Curso | Unos $51.000 (US$47) |
+| Bonos 2 a 5 (lista, guía, maridaje y diploma) | $165.000 |
+| Valor total | Unos $216.000 |
 | Precio de hoy | US$47 (unos $51.000, a $1.086 por dólar) |
 
-**Lectura:** solo los bonos valen entre 2,9 y 3,4 veces el precio del curso. Es decir, quien compra recibe más de $150.000 en bonos y el curso le sale "gratis".
-Frase para los videos: "Solo los bonos valen más de $150.000. Hoy te llevas todo por 47 dólares."
+**Lectura:** el paquete completo vale unos $216.000, más de 4 veces lo que se paga. Solo los bonos valen $165.000, más de 3 veces el precio. Es decir, el curso sale "gratis".
+Frase para los videos: "Te llevas más de doscientos mil pesos en valor por 47 dólares."
 
 ## 1.3 Cuidados (para que la oferta sea creíble y legal)
 - Los valores tienen que ser defendibles. Por ejemplo, el maridaje de $60.000 se puede justificar así: "es lo que cobraría Marcelo por una asesoría para un asado".
@@ -48,9 +46,6 @@ Hotmart: {{días de garantía}}. Hay que confirmarla con Marcelo antes de decirl
 
 | Pendiente | Por qué importa | Quién |
 | --- | --- | --- |
-| Valor del curso (las 9 clases) | Es la base de la pila de valor | Marcelo y Jorge |
-| Si existe el certificado | Suma o resta $25.000 en la pila | Marcelo |
-| Frecuencia y duración de la sesión en vivo | Define el bono 5 | Marcelo |
 | Días de garantía en Hotmart | Va en todos los videos | Agencia |
 | Precio del upgrade "Actualizaciones de por vida" | Para probar subirlo | Agencia |
 | Los 30 vinos de la lista | Hay que armar el PDF | Marcelo |
@@ -156,17 +151,15 @@ Te llevas mi guía para pedir vino en un restaurante.
 Veinticinco mil.
 Te llevas cómo maridar un asado, corte por corte.
 Sesenta mil.
-Y una sesión en vivo conmigo para tus preguntas.
-Veinticinco mil más.
-Solo los bonos valen más de ciento cincuenta mil pesos.
+Y al terminar, tu diploma de Vino desde Cero.
+Cuarenta mil más.
+En total, más de doscientos mil pesos en valor.
 Hoy te llevas todo por cuarenta y siete dólares.
 Y si en tu próximo asado no eliges con más seguridad,
 te devuelvo la plata. El riesgo lo corro yo.
 Soy Marcelo Pino, dos veces Mejor Sommelier de Chile.
 Los bonos son solo hasta {{fecha}}.
 Toca el botón.
-
-Nota: si existe el certificado, agregar "y tu certificado" y cambiar el total a "más de ciento setenta mil".
 
 ## C. Remarketing para quienes abandonaron el pago (20 a 30 segundos)
 Hook en pantalla: TE QUEDASTE A UN CLIC
