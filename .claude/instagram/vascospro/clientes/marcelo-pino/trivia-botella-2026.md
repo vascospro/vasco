@@ -1,11 +1,11 @@
-# Trivia · ¿A quién le debes una botella este año?
+# Trivia · ¿Con quién te faltó tomarte un vino este 2026?
 
 Formato: entrevista en la calle, Marcelo con una botella. Reel de 45 a 60 segundos.
 Las respuestas de la gente NO se escriben: son reales. Aquí va lo que dice Marcelo y cómo se arma el corte.
 
 ## 1. Hook (0–3 s) · la mejor respuesta primero
 [CLIP: el momento más emotivo de las respuestas, de 2 a 3 segundos. Sin la pregunta.]
-Texto en pantalla: ¿A QUIÉN LE DEBES UNA BOTELLA ESTE AÑO?
+Texto en pantalla: ¿CON QUIÉN TE FALTÓ TOMARTE UN VINO ESTE 2026?
 
 ## 2. Presentación (3–8 s)
 Marcelo a cámara, con la botella:
@@ -13,9 +13,8 @@ Marcelo a cámara, con la botella:
 
 ## 3. La pregunta (en cada entrevista)
 Marcelo, mostrando la botella:
-"Esta botella es para cerrar tu año.
-¿A quién le debes una botella este 2026?
-Puede ser quien sea. No tiene que estar aquí."
+"¿Con quién te faltó tomarte un vino este 2026?"
+(No hace falta aclarar nada más: "te faltó" ya lleva a pensar en alguien que no está ahí.)
 
 ## 4. Repreguntas (Marcelo las usa según la respuesta)
 - "¿Por qué esa persona?"
@@ -42,11 +41,12 @@ Cuando la persona dice qué le gusta tomar, Marcelo recomienda en una frase:
 ## 7. Cierre (Marcelo a cámara)
 "Un vino no se mide por lo que cuesta.
 Se mide por con quién lo abres.
-¿Y tú? ¿A quién le debes una botella este año?
+¿Y tú? ¿Con quién te faltó tomarte un vino este año?
+Todavía estás a tiempo.
 Etiquétalo aquí abajo."
 
 ## 8. Texto en pantalla
-- ¿A QUIÉN LE DEBES UNA BOTELLA ESTE AÑO?
+- ¿CON QUIÉN TE FALTÓ TOMARTE UN VINO ESTE 2026?
 - El nombre y el vínculo de cada persona ("Carla, su hermana")
 - Cierre: ETIQUÉTALO
 
